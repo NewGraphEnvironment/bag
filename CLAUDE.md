@@ -192,7 +192,7 @@ white NG icon, white package-name text, Helvetica font.
 
 ### Pin this package in every consumer, or in none
 
-**Two** consumers declare a `Remotes:` entry for this package, `ngr` and `rfp`, and both
+**Two** consumers declare a `Remotes:` entry for this package, `ngr` and a QGIS project builder, and both
 are being pinned to `@v0.4.2` for the duration of the rename — one-line PRs in each,
 which have to merge before this package's rename does. They come off when each switches.
 
